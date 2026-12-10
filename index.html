@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SwiftBMB Productions - Professional Music Production & Beat Store. Custom beats, mixing/mastering services, and studio sessions.">
+    <title>SwiftBMB Productions | Professional Music Production & Beats</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="logo" aria-label="SwiftBMB Productions Home">
+                <span class="logo-icon" aria-hidden="true">♪</span>
+                <span class="logo-text">SwiftBMB</span>
+            </a>
+
+            <div class="nav-links-wrapper">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="beats.html">Beat Store</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="services.html#custom" class="btn btn-nav">Custom</a></li>
+                    <li><a href="booking.html">Book Session</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html" class="btn btn-nav">Contact</a></li>
+                </ul>
+
+                <button class="mobile-menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+                    <span class="hamburger" aria-hidden="true"></span>
+                </button>
+            </div>
+
+            <div class="nav-cart" aria-label="Shopping cart">
+                <a href="cart.html" class="cart-link">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" aria-live="polite">0</span>
+                </a>
+            </div>
+
+            <!-- Admin Button -->
+            <div class="nav-admin" aria-label="Admin panel" style="position: relative; display: inline-block;">
+                <button class="admin-btn" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.5rem 1rem;font-size:0.75rem;background:var(--accent);color:var(--fg-inverse);border:none;border-radius:var(--radius-sm);cursor:pointer;transition:all 0.2s;" aria-label="Open admin panel">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                    Admin
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" role="banner">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="grid-overlay"></div>
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+        </div>
+
+        <div class="hero-content container">
+            <div class="hero-text">
+                <span class="hero-badge">SwiftBMB Productions</span>
+                <h1>Crafting <span class="highlight">Sound</span> That Moves</h1>
+                <p class="hero-subtitle">Professional music production, custom beats, and studio sessions for artists who demand quality.</p>
+
+                <div class="hero-actions">
+                    <a href="beats.html" class="btn btn-primary">Browse Beats</a>
+                    <a href="booking.html" class="btn btn-secondary">Book a Session</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="500">0</span>
+                        <span class="stat-label">Beats Sold</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="50">0</span>
+                        <span class="stat-label">Artists Served</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="10">0</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="100">0</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+                <div class="waveform-display">
+                    <canvas id="hero-waveform" width="400" height="200"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M19 12l-7 7-7-7"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Featured Beats Section -->
+    <section class="section featured-beats" aria-labelledby="featured-heading">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="featured-heading">Featured Beats</h2>
+                <p class="section-subtitle">Hand-crafted instrumentals ready for your next release</p>
+                <a href="beats.html" class="section-link">View All Beats →</a>
+            </header>
+
+            <div class="beats-grid" id="featured-beats-grid" role="list">
+                <!-- Beats populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="section services-overview" aria-labelledby="services-heading">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="services-heading">Production Services</h2>
+                <p class="section-subtitle">Full-service production from concept to release-ready</p>
+            </header>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+                    </div>
+                    <h3>Custom Beat Production</h3>
+                    <p>Original instrumentals tailored to your style, with exclusive rights options available.</p>
+                    <a href="services.html#custom" class="service-link">Learn more →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="22"></line></svg>
+                    </div>
+                    <h3>Mixing & Mastering</h3>
+                    <p>Professional mixing for clarity and punch, mastering for streaming platforms and vinyl.</p>
+                    <a href="services.html#mixing" class="service-link">Learn more →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"></path><path d="M8 21h8"></path><path d="M12 17v4"></path></svg>
+                    </div>
+                    <h3>Studio Sessions</h3>
+                    <p>Book time in our treated recording space with professional gear and engineering.</p>
+                    <a href="booking.html" class="service-link">Book now →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3>Vocal Production</h3>
+                    <p>Recording, comping, tuning, and creative vocal processing for polished performances.</p>
+                    <a href="services.html#vocal" class="service-link">Learn more →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" aria-labelledby="testimonials-heading">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="testimonials-heading">Trusted by Artists</h2>
+                <p class="section-subtitle">Real results from independent artists and labels</p>
+            </header>
+
+            <div class="testimonials-slider" role="region" aria-label="Client testimonials">
+                <div class="testimonials-track" id="testimonials-track">
+                    <article class="testimonial-card">
+                        <div class="testimonial-content"><p>"BeatForge delivered exactly the sound I was hearing in my head."</p></div><div class="testimonial-author"><div class="author-avatar" aria-hidden="true">JM</div><div class="author-info"><span class="author-name">J. Martinez</span><span class="artist-handle">@jmartinezmusic</span></div></article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-content"><p>"Best mixing experience I've had in 8 years of releasing music."</p></div><div class="testimonial-author"><div class="author-avatar" aria-hidden="true">SK</div><div class="author-info"><span class="author-name">Sarah Kim</span><span class="artist-handle">@sarahkmusic</span></div></article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-content"><p>"Booked a studio session for my album vocals."</p></div><div class="testimonial-author"><div class="author-avatar" aria-hidden="true">DC</div><div class="author-info"><span class="author-name">D. Chen</span><span class="artist-handle">@dchenbeats</span></div></article>
+                </div>
+
+                <div class="slider-controls" aria-label="Testimonial navigation">
+                    <button class="slider-btn prev" aria-label="Previous testimonial" disabled><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+                    <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Select testimonial"></div>
+                    <button class="slider-btn next" aria-label="Next testimonial"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta" aria-labelledby="cta-heading">
+        <div class="container">
+            <div class="cta-card">
+                <h2 id="cta-heading">Ready to Elevate Your Sound?</h2>
+                <p>Whether you need a custom beat, professional mixing, or studio time — let's make something great together.</p>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-primary btn-large">Start a Project</a>
+                    <a href="beats.html" class="btn btn-outline btn-large">Browse Beat Store</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo"><span class="logo-icon" aria-hidden="true">♪</span><span class="logo-text">SwiftBMB</span></a><p>Professional music production for artists who demand quality.</p>
+                    <div class="social-links" aria-label="Social media"><a href="#" class="social-link" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a><a href="#" class="social-link" aria-label="SoundCloud"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 1.5c4.1 0 7.5 3.4 7.5 7.5 0 3.2-1.9 5.9-4.5 7.1v2.1c3.2-.7 5.6-3.4 5.6-6.6 0-4.7-4.1-8.5-9.1-8.5-4.1 0-7.7 3.1-8.9 7.3v-2.9c1.4-1.2 3.8-2.2 6.5-2.2z"/></svg></a><a href="#" class="social-link" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><polygon points="10 15 15 12 10 9"></polygon></svg></a><a href="#" class="social-link" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"></polyline></svg></a></div>
+                </div>
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <div class="footer-column"><h4>Beat Store</h4><ul><li><a href="beats.html">All Beats</a></li><li><a href="beats.html?genre=trap">Trap</a></li><li><a href="beats.html?genre=boom-bap">Boom Bap</a></li><li><a href="beats.html?genre=r-b">R&B</a></li><li><a href="beats.html?genre=drill">Drill</a></li><li><a href="beats.html?genre=west-coast">West Coast</a></li></ul></div><div class="footer-column"><h4>Services</h4><ul><li><a href="services.html#custom">Custom Beats</a></li><li><a href="services.html#mixing">Mixing</a></li><li><a href="services.html#mastering">Mastering</a></li><li><a href="services.html#vocal">Vocal Production</a></li><li><a href="booking.html">Studio Sessions</a></li></ul></div><div class="footer-column"><h4>Company</h4><ul><li><a href="portfolio.html">Portfolio</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ</a></li><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li></ul></div><div class="footer-column"><h4>Contact</h4><address><p>123 Music Row, Studio 4B</p><p>Los Angeles, CA 90028</p><p><a href="tel:+13105550123">(310) 555-0123</a></p><p><a href="mailto:hello@beatforge.com">hello@beatforge.com</a></p></address></div>
+                </nav>
+            </div>
+
+            <div class="footer-bottom"><p>&copy; 2025 SwiftBMB Productions. All rights reserved.</p><p class="footer-legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="licensing.html">License Agreement</a></p></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
